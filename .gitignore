@@ -1,0 +1,18 @@
+# Build and publish
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# User-specific files
+.vscode/
+*.user
+*.suo
+
+# Environment and secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
